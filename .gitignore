@@ -1,0 +1,56 @@
+# =========================================================================
+# Spring Boot Standard Gitignore Template
+# =========================================================================
+
+# --- Build Tools ---
+# Maven build output
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Gradle build output
+build/
+.gradle/
+/out/
+
+# --- Spring Boot Specifics ---
+# STS (Spring Tool Suite) cache and metadata
+.sts4-cache/
+.springBeans
+.apt_generated
+
+# Log files
+*.log
+logs/
+
+# --- Environment and Configuration Secrets ---
+# Local profile configuration overrides
+.env
+.env.local
+*.properties.local
+*.yml.local
+
+# --- IDE Settings ---
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+.factorypath
+
+# Visual Studio Code
+.vscode/
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
